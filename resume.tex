@@ -119,13 +119,12 @@
         \resumeItemSingle {
           Overhauled a system daemon brokering hardware debug probe access, moving it
           to a smart-pointer ownership model and shifting device discovery and
-          controller state onto dispatch queues, fixing over a dozen field-reported
-          crashes from races and use-after-free bugs
+          controller state onto dispatch queues, fixing potential races and
+          use-after-free bugs
         }
         \resumeItemSingle {
           Built a new C library from scratch for host-to-probe communication: USB
-          transport, device protocol, firmware recovery and reset, authentication,
-          and chip identity APIs
+          transport, device protocol, firmware recovery and reset, and authentication
         }
         \resumeItemSingle {
           Added cross-triggering support for on-chip debug hardware, including a
@@ -141,7 +140,7 @@
           hardware, and processor memory maps
         }
         \resumeItemSingle {
-          Extended LLDB and GDB debugging across four processor architectures with
+          Extended LLDB and GDB debugging across multiple processor architectures with
           target register descriptions and physical memory access, and improved core
           dump capture for early-boot panics
         }
